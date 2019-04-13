@@ -3,5 +3,5 @@ The parts of the school uniforms _(e.g. Necktie, Blazer, etc.)_. As it may sugge
 Use the words inside the code blocks for the `config.ini`.
 
 * Shirt = `SubShirt`
-* Over-Clothes/Colla = `SubJacketCollar`
+* Over-Clothes/Collar = `SubJacketCollar`
 * Neck-Wear = `SubDecoration`
