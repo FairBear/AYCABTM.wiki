@@ -44,40 +44,40 @@ A.K.A. `Outfit Cards`, they only contain the `clothes` and `accessories`, unlike
 
 **Coordinate_`Coordinate Name` = true**
 
->If this outfit applies to the specified [coordinate](../Coordinates).
+>If this outfit applies to the specified [coordinate](./Coordinates).
 
 ***
 **Clothes = true**
 
 **Clothes_`Clothes Name` = true**
 
->If this outfit should have the specified [clothes](../Clothes) included.
+>If this outfit should have the specified [clothes](./Clothes) included.
 
 ***
 **SubClothes = true**
 
 **SubClothes_`Sub Clothes Name` = true**
 
->If this outfit should have the specified [sub clothes](../Sub-Clothes) included.
+>If this outfit should have the specified [sub clothes](./Sub-Clothes) included.
 
 ***
 **Accessories = true**
 
 **Accessories_`Coordinate Name` = true**
 
->If this outfit should have the [accessories](../Accessories) included on the specified [coordinate](../Coordinate).
+>If this outfit should have the [accessories](./Accessories) included on the specified [coordinate](./Coordinate).
 
 ***
 **ReplaceAccessories = true**
 
 **ReplaceAccessories_`Coordinate Name` = true**
 
->If this outfit should completely overwrite all of the [accessories](../Accessories) on the character in the specified [coordinate](../Coordinate).
+>If this outfit should completely overwrite all of the [accessories](./Accessories) on the character in the specified [coordinate](./Coordinate).
 
 ***
 **ReplaceClothes = true**
 **ReplaceClothes_`Coordinate Name` = true**
 
->If this outfit should completely overwrite all of the [clothes](../Clothes) on the character in the specified [coordinate](../Coordinate).
+>If this outfit should completely overwrite all of the [clothes](./Clothes) on the character in the specified [coordinate](./Coordinate).
 
 ***
