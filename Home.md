@@ -6,6 +6,11 @@ Allows all your characters to choose random clothes every time they enter one of
 You can specify what clothes are chosen.
 
 ## Get Started
-First, make a folder inside `Koikatu\UserData\` and name it `FashionSense`.
 
-Go [here]() for the next step.
+### Easy
+1. [Download](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/FairBear/AYCABTM/tree/master/Example/FashionSense) the `FashionSense` folder inside the `Example` folder in this repository.
+2. Put the `FashionSense` folder inside `Koikatu\UserData`.
+### Advanced
+1. Make a folder inside `Koikatu\UserData` and name it `FashionSense`.
+2. Create another folder inside the `FashionSense` folder and name it however you want.
+3. Put a bunch of `Character Cards` inside the folder you created inside the `FashionSense` folder and it's done!
