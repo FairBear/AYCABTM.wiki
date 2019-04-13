@@ -2,11 +2,6 @@ These are either a `Character Card` or a `Coordinate Card`.
 
 `Outfits` are a combination of clothes and accessories that your characters can wear.
 
-## How to Use
-Just copy and paste a `Character Card` and put it inside an `Outfit Set` folder.
-
-And with that, your characters will now choose outfits inside this folder.
-
 ## Character Cards
 These are the pictures you get when you save a character in the character editor, found in `Koikatu\UserData\chara\female` or `Koikatu\UserData\chara\male`.
 
