@@ -76,6 +76,7 @@ A.K.A. `Outfit Cards`, they only contain the `clothes` and `accessories`, unlike
 
 ***
 **ReplaceClothes = true**
+
 **ReplaceClothes_`Coordinate Name` = true**
 
 >If this outfit should completely overwrite all of the [clothes](./Clothes) on the character in the specified [coordinate](./Coordinate).
