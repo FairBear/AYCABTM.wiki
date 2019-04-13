@@ -20,7 +20,11 @@ A.K.A. `Outfit Cards`, they only contain the `clothes` and `accessories`, unlike
 >
 >Names are **case-sensitive** and require **full name**.
 >
->E.g. `BlackList = [Chumi Haruno, Minase Ai]`, `BlackList = ["Chumi Haruno", "Minase Ai"]`
+>e.g.
+>
+>`BlackList = [Chumi Haruno, Minase Ai]`
+>
+>`BlackList = ["Chumi Haruno", "Minase Ai"]`
 
 ***
 **WhiteList = null**
@@ -29,7 +33,11 @@ A.K.A. `Outfit Cards`, they only contain the `clothes` and `accessories`, unlike
 >
 >Names are **case-sensitive** and require **full name**.
 >
->E.g. `WhiteList = [Chumi Haruno, Minase Ai]`, `WhiteList = ["Chumi Haruno", "Minase Ai"]`
+>e.g.
+>
+>`WhiteList = [Chumi Haruno, Minase Ai]`
+>
+>`WhiteList = ["Chumi Haruno", "Minase Ai"]`
 
 ***
 **Coordinate = true**
