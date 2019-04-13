@@ -14,3 +14,5 @@ You can specify what clothes are chosen.
 1. Make a folder inside `Koikatu\UserData` and name it `FashionSense`.
 2. Create another folder inside the `FashionSense` folder and name it however you want.
 3. Put a bunch of `Character Cards` inside the folder you created inside the `FashionSense` folder and it's done!
+### Configure
+1. Make some `config.ini` files!
