@@ -1,7 +1,7 @@
 # Fashion Sense
 > Formerly All Your Clothes are Belong to Me (AYCABTM).
 
-Allows all your characters to choose random clothes every time they enter one of the [specific places]()!
+Allows all your characters to choose random clothes every time they enter one of the [specific places](https://github.com/FairBear/AYCABTM/wiki/Locations)!
 
 You can specify what clothes are chosen.
 
