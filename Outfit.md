@@ -10,53 +10,66 @@ A.K.A. `Outfit Cards`, they only contain the `clothes` and `accessories`, unlike
 
 # Configuration
 ## [Rule]
-### Weight = 10
-How likely will this specific outfit is chosen out of the other outfits in the same folder. The higher the number, the higher the chance to be chosen. Having a number below or equal to 0 will disable this outfit.
+**Weight = 10**
+>How likely will this specific outfit be chosen out of the other outfits in the same folder. The higher the number, the higher the chance to be chosen. Having a number below or equal to 0 will disable this outfit.
 
 ***
-### BlackList = null
-Character's name listed down in this list will not be able to wear this outfit.
+**BlackList = null**
 
-Names are **case-sensitive** and require **full name**.
-
-E.g. `BlackList = [Chumi Haruno, Minase Ai]`, `BlackList = ["Chumi Haruno", "Minase Ai"]`
-
-***
-### WhiteList = null
-If provided, only the listed characters can wear this outfit.
-
-Names are **case-sensitive** and require **full name**.
-
-E.g. `WhiteList = [Chumi Haruno, Minase Ai]`, `WhiteList = ["Chumi Haruno", "Minase Ai"]`
+>Character's name listed down in this list will not be able to wear this outfit.
+>
+>Names are **case-sensitive** and require **full name**.
+>
+>E.g. `BlackList = [Chumi Haruno, Minase Ai]`, `BlackList = ["Chumi Haruno", "Minase Ai"]`
 
 ***
-### Coordinate = true
-### Coordinate_`Coordinate Name` = true
-If this outfit applies to the specified [coordinate](../Coordinates).
+**WhiteList = null**
+
+>If provided, only the listed characters can wear this outfit.
+>
+>Names are **case-sensitive** and require **full name**.
+>
+>E.g. `WhiteList = [Chumi Haruno, Minase Ai]`, `WhiteList = ["Chumi Haruno", "Minase Ai"]`
 
 ***
-### Clothes = true
-### Clothes_`Clothes Name` = true
-If this outfit should have the specified [clothes](../Clothes) included.
+**Coordinate = true**
+
+**Coordinate_`Coordinate Name` = true**
+
+>If this outfit applies to the specified [coordinate](../Coordinates).
 
 ***
-### SubClothes = true
-### SubClothes_`Sub Clothes Name` = true
-If this outfit should have the specified [sub clothes](../Sub-Clothes) included.
+**Clothes = true**
+
+**Clothes_`Clothes Name` = true**
+
+>If this outfit should have the specified [clothes](../Clothes) included.
 
 ***
-### Accessories = true
-### Accessories_`Coordinate Name` = true
-If this outfit should have the [accessories](../Accessories) included on the specified [coordinate](../Coordinate).
+**SubClothes = true**
+
+**SubClothes_`Sub Clothes Name` = true**
+
+>If this outfit should have the specified [sub clothes](../Sub-Clothes) included.
 
 ***
-### ReplaceAccessories = true
-### ReplaceAccessories_`Coordinate Name` = true
-If this outfit should completely overwrite all of the [accessories](../Accessories) on the character in the specified [coordinate](../Coordinate).
+**Accessories = true**
+
+**Accessories_`Coordinate Name` = true**
+
+>If this outfit should have the [accessories](../Accessories) included on the specified [coordinate](../Coordinate).
 
 ***
-### ReplaceClothes = true
-### ReplaceClothes_`Coordinate Name` = true
-If this outfit should completely overwrite all of the [clothes](../Clothes) on the character in the specified [coordinate](../Coordinate).
+**ReplaceAccessories = true**
+
+**ReplaceAccessories_`Coordinate Name` = true**
+
+>If this outfit should completely overwrite all of the [accessories](../Accessories) on the character in the specified [coordinate](../Coordinate).
+
+***
+**ReplaceClothes = true**
+**ReplaceClothes_`Coordinate Name` = true**
+
+>If this outfit should completely overwrite all of the [clothes](../Clothes) on the character in the specified [coordinate](../Coordinate).
 
 ***
