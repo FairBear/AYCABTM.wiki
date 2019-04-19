@@ -3,7 +3,7 @@
 
 Allows all your characters to choose random clothes every time they enter one of the [specific places](https://github.com/FairBear/AYCABTM/wiki/Locations)!
 
-You can specify what clothes are chosen.
+You can specify what clothes are chosen by putting your `Character Cards` in the `FashionSense` folder.
 
 ## Get Started
 
